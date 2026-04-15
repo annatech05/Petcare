@@ -1,0 +1,15 @@
+com\petcare\security\UserDetailsServiceImpl.class
+com\petcare\security\UserDetailsImpl.class
+com\petcare\repositories\UserRepository.class
+com\petcare\security\AuthTokenFilter.class
+com\petcare\security\JwtUtils.class
+com\petcare\models\User.class
+com\petcare\repositories\VaccinationRepository.class
+com\petcare\security\SecurityConfig.class
+com\petcare\controllers\PetController.class
+com\petcare\models\Vaccination.class
+com\petcare\repositories\PetRepository.class
+com\petcare\controllers\AuthController.class
+com\petcare\controllers\VaccinationController.class
+com\petcare\models\Pet.class
+com\petcare\PetcareApplication.class
